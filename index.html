@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личный сайт-портфолио">
+  <title>Главная — Алекс Морозов</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="logo" href="index.html"><span class="logo-badge">А</span>Алекс</a>
+  <div class="header-actions">
+    <button class="theme-toggle" type="button" aria-label="Сменить тему">🌙</button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav" id="menu">
+      <a href="index.html" class="active" aria-current="page">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="education.html">Образование</a>
+      <a href="family.html">Семья</a>
+      <a href="work.html">Работа</a>
+      <a href="ai.html">Нейросети</a>
+      <a href="creative.html">Творчество</a>
+      <a href="travel.html">Путешествия</a>
+      <a href="charity.html">Волонтёрство</a>
+      <a href="life.html">Моя жизнь</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text card reveal">
+      <span class="eyebrow">Личный сайт</span>
+      <h1>Привет, я <span class="accent">Алекс</span>!</h1>
+      <p class="lead">Учусь, работаю и пробую новое. Здесь собрано всё обо мне: учёба, работа, увлечения и путешествия.</p>
+      <div class="hero-buttons">
+        <a href="about.html" class="btn">Обо мне</a>
+        <a href="work.html" class="btn btn-ghost">Моя работа</a>
+      </div>
+      <ul class="stats">
+        <li><b data-count="3">0</b><span>года учёбы</span></li>
+        <li><b data-count="12">0</b><span>проектов</span></li>
+        <li><b data-count="7">0</b><span>стран</span></li>
+      </ul>
+    </div>
+    <figure class="photo-card hero-photo reveal"><img src="images/hero.svg" alt="Портрет" loading="lazy"></figure>
+  </section>
+  <h2 class="reveal">Разделы сайта</h2>
+  <div class="tiles">
+    <a class="tile reveal" href="about.html"><span class="tile-icon">👋</span>Обо мне</a>
+    <a class="tile reveal" href="education.html"><span class="tile-icon">🎓</span>Образование</a>
+    <a class="tile reveal" href="family.html"><span class="tile-icon">🏡</span>Семья</a>
+    <a class="tile reveal" href="work.html"><span class="tile-icon">💼</span>Работа</a>
+    <a class="tile reveal" href="ai.html"><span class="tile-icon">🤖</span>Нейросети</a>
+    <a class="tile reveal" href="creative.html"><span class="tile-icon">🎨</span>Творчество</a>
+    <a class="tile reveal" href="travel.html"><span class="tile-icon">✈️</span>Путешествия</a>
+    <a class="tile reveal" href="charity.html"><span class="tile-icon">🐾</span>Волонтёрство</a>
+    <a class="tile reveal" href="life.html"><span class="tile-icon">✨</span>Моя жизнь</a>
+  </div>
+</main>
+<footer class="footer">
+  <p>© 2025 Алекс Морозов. Шаблон личного сайта: замените тексты и картинки на свои.</p>
+  <a href="#" class="to-top" aria-label="Наверх">↑</a>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Закрыть">×</button><img alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мои хобби">
+  <title>Творчество — Алекс Морозов</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="logo" href="index.html"><span class="logo-badge">А</span>Алекс</a>
+  <div class="header-actions">
+    <button class="theme-toggle" type="button" aria-label="Сменить тему">🌙</button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav" id="menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="education.html">Образование</a>
+      <a href="family.html">Семья</a>
+      <a href="work.html">Работа</a>
+      <a href="ai.html">Нейросети</a>
+      <a href="creative.html" class="active" aria-current="page">Творчество</a>
+      <a href="travel.html">Путешествия</a>
+      <a href="charity.html">Волонтёрство</a>
+      <a href="life.html">Моя жизнь</a>
+  </nav>
+</header>
+<main>
+  <h1 class="reveal">Творчество</h1>
+  <div class="split split-2">
+    <div class="card reveal">
+      <h2>Мои хобби</h2>
+      <ul class="tags"><li>Рисование</li><li>Фотография</li><li>Музыка</li><li>Чтение</li></ul>
+    </div>
+    <figure class="photo-card side reveal"><img src="images/creative-1.svg" alt="Рисование" loading="lazy"></figure>
+  </div>
+  <div class="gallery">
+    <figure class="photo-card reveal"><img src="images/creative-2.svg" alt="Краски" loading="lazy"></figure>
+    <figure class="photo-card reveal"><img src="images/creative-3.svg" alt="Вдохновение" loading="lazy"></figure>
+  </div>
+  <div class="card reveal">
+    <h2>О творчестве</h2>
+    <p>Творчество помогает выражать чувства, мысли и мечты. Оно развивает воображение, учит находить нестандартные решения и делает жизнь ярче.</p>
+  </div>
+</main>
+<footer class="footer">
+  <p>© 2025 Алекс Морозов. Шаблон личного сайта: замените тексты и картинки на свои.</p>
+  <a href="#" class="to-top" aria-label="Наверх">↑</a>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Закрыть">×</button><img alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

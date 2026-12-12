@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Добрые дела">
+<title>Добрые дела</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3c2"/><stop offset="1" stop-color="#ff9fa0"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/><rect width="800" height="600" fill="url(#glow)"/>
+<circle cx="299" cy="180" r="104" fill="#ffcf5c" opacity="0.37"/><circle cx="341" cy="409" r="93" fill="#c2427a" opacity="0.59"/><circle cx="148" cy="102" r="102" fill="#fff" opacity="0.56"/><circle cx="273" cy="171" r="132" fill="#fff" opacity="0.33"/><circle cx="508" cy="151" r="166" fill="#fff" opacity="0.32"/><circle cx="180" cy="95" r="91" fill="#c2427a" opacity="0.53"/><circle cx="253" cy="315" r="61" fill="#ffcf5c" opacity="0.27"/><path d="M400.0 456.0 C 100.0 270.0 250.0 60.0 400.0 216.0 C 550.0 60.0 700.0 270.0 400.0 456.0Z" fill="#c2427a"/></svg>

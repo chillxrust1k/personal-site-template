@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мои поездки">
+  <title>Путешествия — Алекс Морозов</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="logo" href="index.html"><span class="logo-badge">А</span>Алекс</a>
+  <div class="header-actions">
+    <button class="theme-toggle" type="button" aria-label="Сменить тему">🌙</button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav" id="menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="education.html">Образование</a>
+      <a href="family.html">Семья</a>
+      <a href="work.html">Работа</a>
+      <a href="ai.html">Нейросети</a>
+      <a href="creative.html">Творчество</a>
+      <a href="travel.html" class="active" aria-current="page">Путешествия</a>
+      <a href="charity.html">Волонтёрство</a>
+      <a href="life.html">Моя жизнь</a>
+  </nav>
+</header>
+<main>
+  <h1 class="reveal">Путешествия</h1>
+  <div class="row">
+    <figure class="photo-card side reveal"><img src="images/travel-1.svg" alt="Горы" loading="lazy"></figure>
+    <div class="card reveal"><h2>Почему я люблю путешествия</h2><p>Путешествия открывают новые места, культуры и эмоции. В поездках я узнаю больше о мире и о себе, вдохновляюсь и возвращаюсь с новыми идеями.</p></div>
+  </div>
+  <div class="row row-reverse">
+    <figure class="photo-card side reveal"><img src="images/travel-2.svg" alt="Город огней" loading="lazy"></figure>
+    <div class="card reveal"><h2>Мои любимые места</h2><p>Больше всего люблю большие города вечером: огни набережных, мосты и тихие дворики. В любую погоду там есть на что посмотреть.</p></div>
+  </div>
+  <div class="row">
+    <figure class="photo-card side reveal"><img src="images/travel-3.svg" alt="Побережье" loading="lazy"></figure>
+    <div class="card reveal"><h2>Планы на будущее</h2><p>Хочу увидеть океан и древние памятники архитектуры своими глазами. Список мест для поездок растёт каждый год.</p></div>
+  </div>
+</main>
+<footer class="footer">
+  <p>© 2025 Алекс Морозов. Шаблон личного сайта: замените тексты и картинки на свои.</p>
+  <a href="#" class="to-top" aria-label="Наверх">↑</a>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Закрыть">×</button><img alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

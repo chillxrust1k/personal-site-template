@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Где и чему я учусь">
+  <title>Образование — Алекс Морозов</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="logo" href="index.html"><span class="logo-badge">А</span>Алекс</a>
+  <div class="header-actions">
+    <button class="theme-toggle" type="button" aria-label="Сменить тему">🌙</button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav" id="menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="education.html" class="active" aria-current="page">Образование</a>
+      <a href="family.html">Семья</a>
+      <a href="work.html">Работа</a>
+      <a href="ai.html">Нейросети</a>
+      <a href="creative.html">Творчество</a>
+      <a href="travel.html">Путешествия</a>
+      <a href="charity.html">Волонтёрство</a>
+      <a href="life.html">Моя жизнь</a>
+  </nav>
+</header>
+<main>
+  <h1 class="reveal">Образование</h1>
+  <p class="card reveal">Я студент 3 курса университета. Учусь на очной форме и параллельно прохожу онлайн-курсы.</p>
+  <div class="gallery">
+    <figure class="photo-card reveal"><img src="images/edu-1.svg" alt="Учёба" loading="lazy"></figure>
+    <figure class="photo-card reveal"><img src="images/edu-2.svg" alt="Университет" loading="lazy"></figure>
+    <figure class="photo-card reveal"><img src="images/edu-3.svg" alt="Занятия" loading="lazy"></figure>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item card reveal"><span class="timeline-date">2015 – 2022</span><h3>Школа</h3><p>Профильный класс, любимые предметы: математика и информатика.</p></div>
+    <div class="timeline-item card reveal"><span class="timeline-date">2022 – сейчас</span><h3>Университет</h3><p>Факультет информационных технологий, специальность «Программная инженерия».</p></div>
+    <div class="timeline-item card reveal"><span class="timeline-date">2024</span><h3>Онлайн-курсы</h3><p>Веб-разработка и основы дизайна интерфейсов.</p></div>
+  </div>
+</main>
+<footer class="footer">
+  <p>© 2025 Алекс Морозов. Шаблон личного сайта: замените тексты и картинки на свои.</p>
+  <a href="#" class="to-top" aria-label="Наверх">↑</a>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Закрыть">×</button><img alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

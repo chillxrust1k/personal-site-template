@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000" role="img" aria-label="Море">
+<title>Море</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4f1ff"/><stop offset="1" stop-color="#8ec5ff"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="700" height="1000" fill="url(#bg)"/><rect width="700" height="1000" fill="url(#glow)"/>
+<circle cx="350.0" cy="420.0" r="98.00000000000001" fill="#5ce1e6"/><path d="M0 550 Q 44 520 88 550 T 175 550 Q 219 520 262 550 T 350 550 Q 394 520 438 550 T 525 550 Q 569 520 612 550 T 700 550 L 700 1000 L 0 1000 Z" fill="#3a6fd8" opacity="0.30"/><path d="M0 660 Q 44 630 88 660 T 175 660 Q 219 630 262 660 T 350 660 Q 394 630 438 660 T 525 660 Q 569 630 612 660 T 700 660 L 700 1000 L 0 1000 Z" fill="#3a6fd8" opacity="0.50"/><path d="M0 770 Q 44 740 88 770 T 175 770 Q 219 740 262 770 T 350 770 Q 394 740 438 770 T 525 770 Q 569 740 612 770 T 700 770 L 700 1000 L 0 1000 Z" fill="#3a6fd8" opacity="0.70"/><path d="M0 880 Q 44 850 88 880 T 175 880 Q 219 850 262 880 T 350 880 Q 394 850 438 880 T 525 880 Q 569 850 612 880 T 700 880 L 700 1000 L 0 1000 Z" fill="#3a6fd8" opacity="0.90"/></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Настроение">
+<title>Настроение</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0fff2"/><stop offset="1" stop-color="#9be7c4"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/><rect width="600" height="800" fill="url(#glow)"/>
+<circle cx="449" cy="186" r="78" fill="#ffd36e" opacity="0.50"/><circle cx="249" cy="175" r="87" fill="#ffd36e" opacity="0.56"/><circle cx="236" cy="308" r="71" fill="#fff" opacity="0.55"/><circle cx="46" cy="48" r="130" fill="#ffd36e" opacity="0.36"/><circle cx="190" cy="68" r="140" fill="#2f9e7a" opacity="0.50"/><circle cx="137" cy="259" r="137" fill="#2f9e7a" opacity="0.51"/><circle cx="504" cy="422" r="68" fill="#2f9e7a" opacity="0.29"/></svg>

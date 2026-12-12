@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900" role="img" aria-label="Закат">
+<title>Закат</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e8ff"/><stop offset="1" stop-color="#d5b8ff"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="900" fill="url(#bg)"/><rect width="800" height="900" fill="url(#glow)"/>
+<circle cx="400.0" cy="378.0" r="112.00000000000001" fill="#f9a8d4"/><path d="M0 495 Q 50 468 100 495 T 200 495 Q 250 468 300 495 T 400 495 Q 450 468 500 495 T 600 495 Q 650 468 700 495 T 800 495 L 800 900 L 0 900 Z" fill="#8b5cf6" opacity="0.30"/><path d="M0 594 Q 50 567 100 594 T 200 594 Q 250 567 300 594 T 400 594 Q 450 567 500 594 T 600 594 Q 650 567 700 594 T 800 594 L 800 900 L 0 900 Z" fill="#8b5cf6" opacity="0.50"/><path d="M0 693 Q 50 666 100 693 T 200 693 Q 250 666 300 693 T 400 693 Q 450 666 500 693 T 600 693 Q 650 666 700 693 T 800 693 L 800 900 L 0 900 Z" fill="#8b5cf6" opacity="0.70"/><path d="M0 792 Q 50 765 100 792 T 200 792 Q 250 765 300 792 T 400 792 Q 450 765 500 792 T 600 792 Q 650 765 700 792 T 800 792 L 800 900 L 0 900 Z" fill="#8b5cf6" opacity="0.90"/></svg>

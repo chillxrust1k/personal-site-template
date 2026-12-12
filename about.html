@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Немного о себе">
+  <title>Обо мне — Алекс Морозов</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="logo" href="index.html"><span class="logo-badge">А</span>Алекс</a>
+  <div class="header-actions">
+    <button class="theme-toggle" type="button" aria-label="Сменить тему">🌙</button>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav" id="menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html" class="active" aria-current="page">Обо мне</a>
+      <a href="education.html">Образование</a>
+      <a href="family.html">Семья</a>
+      <a href="work.html">Работа</a>
+      <a href="ai.html">Нейросети</a>
+      <a href="creative.html">Творчество</a>
+      <a href="travel.html">Путешествия</a>
+      <a href="charity.html">Волонтёрство</a>
+      <a href="life.html">Моя жизнь</a>
+  </nav>
+</header>
+<main>
+  <h1 class="reveal">Обо мне</h1>
+  <div class="card info-list reveal">
+    <p><strong>Имя:</strong> Алекс Морозов</p>
+    <p><strong>Возраст:</strong> 20 лет</p>
+    <p><strong>Любимый город:</strong> Энск. Здесь я родился и вырос: небольшой и уютный город, где все улицы знакомы с детства.</p>
+  </div>
+  <div class="gallery gallery-about">
+    <figure class="photo-card reveal"><img src="images/about-1.svg" alt="Родной город" loading="lazy"></figure>
+    <figure class="photo-card tall reveal"><img src="images/about-3.svg" alt="Портрет" loading="lazy"></figure>
+    <figure class="photo-card reveal"><img src="images/about-2.svg" alt="Природа" loading="lazy"></figure>
+    <figure class="photo-card tall reveal"><img src="images/about-4.svg" alt="Море" loading="lazy"></figure>
+  </div>
+</main>
+<footer class="footer">
+  <p>© 2025 Алекс Морозов. Шаблон личного сайта: замените тексты и картинки на свои.</p>
+  <a href="#" class="to-top" aria-label="Наверх">↑</a>
+</footer>
+<div class="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Закрыть">×</button><img alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Помощь животным">
+<title>Помощь животным</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0fff2"/><stop offset="1" stop-color="#9be7c4"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/><rect width="800" height="600" fill="url(#glow)"/>
+<circle cx="720" cy="483" r="66" fill="#ffd36e" opacity="0.55"/><circle cx="388" cy="447" r="69" fill="#fff" opacity="0.52"/><circle cx="193" cy="425" r="100" fill="#fff" opacity="0.26"/><circle cx="510" cy="125" r="151" fill="#ffd36e" opacity="0.43"/><circle cx="211" cy="421" r="134" fill="#ffd36e" opacity="0.37"/><circle cx="471" cy="75" r="70" fill="#fff" opacity="0.52"/><circle cx="646" cy="285" r="90" fill="#fff" opacity="0.59"/><ellipse cx="400.0" cy="360.0" rx="108.0" ry="90.0" fill="#2f9e7a"/><ellipse cx="280.0" cy="240.0" rx="42.0" ry="54.0" fill="#2f9e7a"/><ellipse cx="352.0" cy="162.0" rx="42.0" ry="54.0" fill="#2f9e7a"/><ellipse cx="448.0" cy="162.0" rx="42.0" ry="54.0" fill="#2f9e7a"/><ellipse cx="520.0" cy="240.0" rx="42.0" ry="54.0" fill="#2f9e7a"/></svg>

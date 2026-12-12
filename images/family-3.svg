@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Прогулка">
+<title>Прогулка</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0fff2"/><stop offset="1" stop-color="#9be7c4"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/><rect width="800" height="800" fill="url(#glow)"/>
+<circle cx="576.0" cy="224.00000000000003" r="88.0" fill="#ffd36e" opacity=".9"/><polygon points="0,800 0,391 133,341 267,388 533,354 733,361 800,440 800,800" fill="#2f9e7a" opacity="0.35"/><polygon points="0,800 0,499 267,471 400,456 533,512 800,379 800,544 800,800" fill="#2f9e7a" opacity="0.6"/><polygon points="0,800 0,501 267,558 427,484 627,600 800,640 800,800" fill="#2f9e7a" opacity="0.95"/></svg>

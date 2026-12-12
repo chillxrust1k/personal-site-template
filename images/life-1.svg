@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900" role="img" aria-label="Выходные">
+<title>Выходные</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd6e8"/><stop offset="1" stop-color="#c9b6ff"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="900" fill="url(#bg)"/><rect width="800" height="900" fill="url(#glow)"/>
+<circle cx="576.0" cy="252.00000000000003" r="88.0" fill="#ff8fb8" opacity=".9"/><polygon points="0,900 0,427 133,327 293,493 453,444 613,343 747,490 800,495 800,900" fill="#7b5cd6" opacity="0.35"/><polygon points="0,900 0,515 200,423 400,493 560,437 720,526 800,612 800,900" fill="#7b5cd6" opacity="0.6"/><polygon points="0,900 0,645 200,661 360,662 627,527 800,720 800,900" fill="#7b5cd6" opacity="0.95"/></svg>
